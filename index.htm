@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca al topo</title>
+  <link rel="stylesheet" href="etilos.css">
+  <script src="codigo.js"></script>
+</head>
+<body>
+  <main class="contenedor">
+    <header class="cabecera"
+      <div class="etiqueta">MINIJUEGO · MEMORIA VISUAL</div>
+      <h1>¡Busca al <span>topo!</span> 🐾</h1>
+      <p class="instrucciones">Memoriza dónde aparecen los 5 topos. Cuando se escondan, ¡encuéntralos!</p>
+      <div id="datos" aria-live="polite">
+        <div class=""><span class="indicador-icono">🎯</span><div><small>Topos restantes</small><strong id="toposRestantes">5</strong></div></div>
+        <div class="indicador"><span class="indicador-icono">❌</span><div><small>Fallos</small><strong id="fallos">0</strong></div></div>
+        <div class="indicador"><span class="indicador-icono">🏆</span><div><small>Récord (fallos)</small><strong id="recordCabecera">—</strong></div></div>
+      </div>
+    </header>
+    <section class="tablero-contenedor" aria-label="Tablero del juego">
+      <p id="mensaje" class="mensaje" aria-live="polite">¡Memoriza las posiciones!</p>
+      <div id="juego">
+        <div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div>
+        <div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div>
+        <div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div>
+        <div class="casillas"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div>
+        <div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div>
+        <div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div><div class="casilla"></div>
+      </div>
+    </section>
+    <button type="button" id="volverJugar" class="boton">↻ &nbsp; Volver a jugar</button>
+    <p class="pie">Cada fallo cuenta. ¡Intenta superar tu récord!</p>
+  </main>
+  <div id="final" class="fondo-modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="tituloFinal">
+      <div class="trofeo">🏆</div>
+      <h2 id="tituloFinal">¡Partida terminada!</h2>
+      <p>Has encontrado a todos los topos.</p>
+      <div class="resultados"><div>Tu resultado <strong id="resultado"></strong></div><div>Récord de fallos <strong id="record"></strong></div></div>
+      <button type="button" id="cerrar" class="boton">Cerrar</button>
+    </section>
+  </div>
+</body>
+</html>
